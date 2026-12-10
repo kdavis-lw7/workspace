@@ -1,0 +1,2 @@
+# workspace
+self-hosting everything.
